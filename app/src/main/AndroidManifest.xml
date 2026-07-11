@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- acceder a internet y realizar operaciones de red -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- la aplicación mantenga la pantalla encendida y el procesador activo,
+    evitando que el dispositivo entre en modo de suspensión,
+    incluso si el usuario no está interactuando con la aplicación -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- la aplicación acceda a información sobre el
+    estado de las redes disponibles en el dispositivo,
+    como si hay conexión Wi-Fi o datos móviles, y su estado (conectado o no) -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MqttH"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MqttH">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
